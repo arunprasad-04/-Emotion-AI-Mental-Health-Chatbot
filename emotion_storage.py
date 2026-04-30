@@ -61,8 +61,8 @@ def get_last_few_emotions(n=5):
                 return []
     return []
 
-# Example usage (You can remove this part in the final implementation)
+
 if __name__ == "__main__":
-    save_emotion_to_json("happy")  # Test saving an emotion
-    print("Latest emotion:", get_latest_emotion())  # Test retrieving the latest emotion
+    save_emotion_to_json("happy")  
+    print("Latest emotion:", get_latest_emotion()) 
     print("Recent emotions:", get_last_few_emotions(5))

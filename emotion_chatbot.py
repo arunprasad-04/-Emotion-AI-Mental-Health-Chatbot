@@ -17,21 +17,25 @@ fallback_responses = {
     "happy": [
         "That's amazing! What made you happy today? 😊",
         "I'm glad to hear that! Want to share the good news?",
+        "I'm so happy for you! What's making you feel this way? 🎉",
         "Happiness is contagious! What’s making you smile today? ✨"
     ],
     "sad": [
         "I'm here for you. Do you want to talk about what’s making you sad? 💙",
         "It’s okay to feel down sometimes. What usually makes you feel better?",
+        "Dont worry, I'm here to listen. Would you like to share what's on your mind?"
         "You are not alone. Talking helps! What's on your mind?"
     ],
     "angry": [
         "I understand. Would you like to try a breathing exercise to calm down? 🧘",
         "Anger is natural, but expressing it in a healthy way helps. What happened?",
+        "I’m sorry you’re feeling this way. Do you want to talk about what’s making you angry? 😔",
         "Sometimes a good song helps! Want me to suggest a calming track? 🎵"
     ],
     "neutral": [
         "Just a normal day, huh? How can I make it better for you? 😊",
         "Let’s talk! What’s been on your mind lately?",
+        "I'm here to chat whenever you need. What’s something you enjoy doing? 🌟",
         "How about some fun music to brighten your mood? 🎶"
     ]
 }
